@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.inboxloop/inboxloop",
+  "title": "InboxLoop",
+  "description": "Manage Instagram and Facebook comment-to-DM automations from Claude, ChatGPT and Cursor.",
+  "version": "1.0.0",
+  "websiteUrl": "https://inboxloop.io",
+  "repository": {
+    "url": "https://github.com/inboxloop/inboxloop-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.inboxloop.io/mcp"
+    }
+  ]
+}
