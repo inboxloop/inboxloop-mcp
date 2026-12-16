@@ -266,7 +266,7 @@ In InboxLoop, open **Settings → AI connectors** and disconnect. You can also r
 - 🔒 [Privacy policy](https://inboxloop.io/privacy) · [Terms](https://inboxloop.io/terms)
 
 ## Support
-
+- Website: [inboxloop.io](https://inboxloop.io/?utm_source=github&utm_medium=readme&utm_campaign=mcp)
 - Email: [founder@inboxloop.io](mailto:founder@inboxloop.io)
 - Bugs and feature requests: [open an issue](https://github.com/inboxloop/inboxloop-mcp/issues)
 
