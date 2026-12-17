@@ -3,7 +3,7 @@
   "name": "io.github.inboxloop/inboxloop",
   "title": "InboxLoop",
   "description": "Manage Instagram and Facebook comment-to-DM automations from Claude, ChatGPT and Cursor.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://inboxloop.io",
   "icons": [
     {
