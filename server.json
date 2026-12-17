@@ -5,6 +5,12 @@
   "description": "Manage Instagram and Facebook comment-to-DM automations from Claude, ChatGPT and Cursor.",
   "version": "1.0.0",
   "websiteUrl": "https://inboxloop.io",
+  "icons": [
+    {
+      "src": "https://inboxloop.io/icons/icon-192.png",
+      "mimeType": "image/png"
+    }
+  ],
   "repository": {
     "url": "https://github.com/inboxloop/inboxloop-mcp",
     "source": "github"
